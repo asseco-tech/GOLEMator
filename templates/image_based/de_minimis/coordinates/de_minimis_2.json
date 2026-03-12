@@ -1,0 +1,108 @@
+{
+    "number_of_pages": 1,
+    "page_path_folder": "../images/",
+    "page_path_list": [
+        "de_minimis_2.png"
+    ],
+    "entities_list": [
+        {
+            "name": "imie_nazwisko",
+            "coordinates": [
+                198,
+                400,
+                775,
+                443
+            ],
+            "type": "text",
+            "page_number": 0
+        },
+        {
+            "name": "imie_nazwisko",
+            "coordinates": [
+                201,
+                1470,
+                432,
+                1531
+            ],
+            "type": "text",
+            "page_number": 0
+        },
+        {
+            "name": "imie_nazwisko",
+            "coordinates": [
+                1221,
+                1470,
+                1447,
+                1531
+            ],
+            "type": "text",
+            "page_number": 0
+        },
+        {
+            "name": "data_wniosku",
+            "coordinates": [
+                1250,
+                190,
+                1451,
+                218
+            ],
+            "type": "text",
+            "page_number": 0
+        },
+        {
+            "name": "data_podpisu",
+            "coordinates": [
+                1000,
+                1480,
+                1131,
+                1530
+            ],
+            "type": "text",
+            "page_number": 0
+        },
+        {
+            "name": "stanowisko_sluzbowe",
+            "coordinates": [
+                600,
+                1480,
+                850,
+                1530
+            ],
+            "type": "text",
+            "page_number": 0
+        },
+        {
+            "name": "adres_przedsiebiorcy",
+            "coordinates": [
+                201,
+                540,
+                760,
+                595
+            ],
+            "type": "text",
+            "page_number": 0
+        },
+        {
+            "name": "kwota_pomocy_pln",
+            "coordinates": [
+                201,
+                960,
+                620,
+                1000
+            ],
+            "type": "text",
+            "page_number": 0
+        },
+        {
+            "name": "kwota_pomocy_euro",
+            "coordinates": [
+                828,
+                960,
+                1290,
+                1000
+            ],
+            "type": "text",
+            "page_number": 0
+        }
+    ]
+}

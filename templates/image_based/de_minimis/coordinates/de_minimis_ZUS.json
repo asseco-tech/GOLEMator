@@ -1,0 +1,552 @@
+{
+    "number_of_pages": 2,
+    "page_path_folder": "../images/",
+    "page_path_list": [
+        "de_minimis_ZUS-1.png",
+        "de_minimis_ZUS-2.png"
+    ],
+    "entities_list": [
+        {
+            "name": "numer_zaswiadczenia",
+            "coordinates": [
+                545,
+                67,
+                935,
+                115
+            ],
+            "type": "text",
+            "page_number": 0
+        },
+        {
+            "name": "nip_organu",
+            "coordinates": [
+                147,
+                860,
+                580,
+                902
+            ],
+            "type": "rectangles",
+            "n_rectangles": 10,
+            "page_number": 0
+        },
+        {
+            "name": "data_wniosku",
+            "coordinates": [
+                145,
+                161,
+                585,
+                202
+            ],
+            "type": "complex",
+            "subfields": [
+                {
+                    "coordinates": [
+                        145,
+                        161,
+                        230,
+                        202
+                    ],
+                    "type": "rectangles",
+                    "n_rectangles": 2,
+                    "char_range": [
+                        8,
+                        10
+                    ],
+                    "page_number": 0
+                },
+                {
+                    "coordinates": [
+                        278,
+                        161,
+                        366,
+                        202
+                    ],
+                    "type": "rectangles",
+                    "n_rectangles": 2,
+                    "char_range": [
+                        5,
+                        6
+                    ],
+                    "page_number": 0
+                },
+                {
+                    "coordinates": [
+                        408,
+                        161,
+                        586,
+                        202
+                    ],
+                    "type": "rectangles",
+                    "n_rectangles": 4,
+                    "char_range": [
+                        0,
+                        3
+                    ],
+                    "page_number": 0
+                }
+            ]
+        },
+        {
+            "name": "organ_pomagajacy",
+            "coordinates": [
+                137,
+                945,
+                1503,
+                1032
+            ],
+            "type": "text",
+            "page_number": 0
+        },
+        {
+            "name": "adres_organu",
+            "coordinates": [
+                147,
+                1078,
+                1503,
+                1162
+            ],
+            "type": "text",
+            "page_number": 0
+        },
+        {
+            "name": "zaswiadczenie_wydane_albo_korekta",
+            "type": "choice",
+            "options": [
+                {
+                    "option": "zaswiadczenie",
+                    "coordinates": [
+                        360,
+                        296,
+                        407,
+                        340
+                    ],
+                    "name": "tick_LEGACYFUNC",
+                    "type": "text",
+                    "page_number": 0
+                },
+                {
+                    "option": "korekta",
+                    "coordinates": [
+                        147,
+                        1300,
+                        1503,
+                        1340
+                    ],
+                    "type": "list",
+                    "subfields": [
+                        {
+                            "coordinates": [
+                                1062,
+                                381,
+                                1505,
+                                423
+                            ],
+                            "type": "complex",
+                            "name": "data_wniosku_stare",
+                            "subfields": [
+                                {
+                                    "coordinates": [
+                                        1062,
+                                        381,
+                                        1150,
+                                        423
+                                    ],
+                                    "type": "rectangles",
+                                    "n_rectangles": 2,
+                                    "char_range": [
+                                        8,
+                                        10
+                                    ],
+                                    "page_number": 0
+                                },
+                                {
+                                    "coordinates": [
+                                        1198,
+                                        381,
+                                        1286,
+                                        423
+                                    ],
+                                    "type": "rectangles",
+                                    "n_rectangles": 2,
+                                    "char_range": [
+                                        5,
+                                        6
+                                    ],
+                                    "page_number": 0
+                                },
+                                {
+                                    "coordinates": [
+                                        1330,
+                                        381,
+                                        1505,
+                                        423
+                                    ],
+                                    "type": "rectangles",
+                                    "n_rectangles": 4,
+                                    "char_range": [
+                                        0,
+                                        3
+                                    ],
+                                    "page_number": 0
+                                }
+                            ]
+                        },
+                        {
+                            "coordinates": [
+                                848,
+                                296,
+                                890,
+                                343
+                            ],
+                            "type": "text",
+                            "name": "tick_LEGACYFUNC",
+                            "page_number": 0
+                        },
+                        {
+                            "coordinates": [
+                                582,
+                                383,
+                                804,
+                                425
+                            ],
+                            "type": "text",
+                            "name": "numer_zaswiadczenia_stare",
+                            "page_number": 0
+                        },
+                        {
+                            "name": "empty_field",
+                            "coordinates": [],
+                            "type": "empty",
+                            "page_number": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "empty_field",
+            "coordinates": [],
+            "type": "empty",
+            "page_number": 0
+        },
+        {
+            "name": "informacje_beneficjenta_wspolnika",
+            "coordinates": [
+                147,
+                1300,
+                1503,
+                1340
+            ],
+            "type": "list",
+            "subfields": [
+                {
+                    "name": "beneficjent",
+                    "coordinates": [
+                        147,
+                        1400,
+                        1503,
+                        1440
+                    ],
+                    "type": "list",
+                    "subfields": [
+                        {
+                            "name": "nip_beneficjent",
+                            "coordinates": [
+                                147,
+                                1440,
+                                580,
+                                1480
+                            ],
+                            "type": "rectangles",
+                            "n_rectangles": 10,
+                            "page_number": 0
+                        },
+                        {
+                            "name": "imie_nazwisko_beneficjent",
+                            "coordinates": [
+                                147,
+                                1534,
+                                762,
+                                1615
+                            ],
+                            "type": "text",
+                            "page_number": 0
+                        },
+                        {
+                            "name": "adres_beneficjent",
+                            "coordinates": [
+                                147,
+                                1695,
+                                762,
+                                1824
+                            ],
+                            "type": "text",
+                            "page_number": 0
+                        },
+                        {
+                            "name": "wspolnik",
+                            "type": "choice",
+                            "options": [
+                                {
+                                    "name": "empty_field",
+                                    "coordinates": [],
+                                    "type": "empty"
+                                },
+                                {
+                                    "name": "wspolnik",
+                                    "coordinates": [
+                                        147,
+                                        1860,
+                                        762,
+                                        1900
+                                    ],
+                                    "type": "list",
+                                    "subfields": [
+                                        {
+                                            "name": "nip_wspolnik",
+                                            "coordinates": [
+                                                890,
+                                                1440,
+                                                1333,
+                                                1480
+                                            ],
+                                            "type": "rectangles",
+                                            "n_rectangles": 10,
+                                            "page_number": 0
+                                        },
+                                        {
+                                            "name": "imie_nazwisko_wspolnik",
+                                            "coordinates": [
+                                                890,
+                                                1534,
+                                                1503,
+                                                1620
+                                            ],
+                                            "type": "text",
+                                            "page_number": 0
+                                        },
+                                        {
+                                            "name": "adres_wspolnik",
+                                            "coordinates": [
+                                                890,
+                                                1695,
+                                                1503,
+                                                1830
+                                            ],
+                                            "type": "text",
+                                            "page_number": 0
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "data_pomocy",
+            "coordinates": [
+                626,
+                1923,
+                1065,
+                1963
+            ],
+            "type": "complex",
+            "subfields": [
+                {
+                    "coordinates": [
+                        626,
+                        1923,
+                        714,
+                        1967
+                    ],
+                    "type": "rectangles",
+                    "n_rectangles": 2,
+                    "char_range": [
+                        8,
+                        10
+                    ],
+                    "page_number": 0
+                },
+                {
+                    "coordinates": [
+                        760,
+                        1923,
+                        850,
+                        1967
+                    ],
+                    "type": "rectangles",
+                    "n_rectangles": 2,
+                    "char_range": [
+                        5,
+                        6
+                    ],
+                    "page_number": 0
+                },
+                {
+                    "coordinates": [
+                        890,
+                        1923,
+                        1065,
+                        1967
+                    ],
+                    "type": "rectangles",
+                    "n_rectangles": 4,
+                    "char_range": [
+                        0,
+                        3
+                    ],
+                    "page_number": 0
+                }
+            ]
+        },
+        {
+            "name": "podstawa_prawna",
+            "coordinates": [
+                363,
+                1982,
+                1507,
+                2142
+            ],
+            "type": "text",
+            "page_number": 0
+        },
+        {
+            "name": "kwota_pomocy_pln",
+            "coordinates": [
+                363,
+                2160,
+                627,
+                2200
+            ],
+            "type": "text",
+            "page_number": 0
+        },
+        {
+            "name": "kwota_pomocy_euro",
+            "coordinates": [
+                980,
+                2160,
+                1244,
+                2200
+            ],
+            "type": "text",
+            "page_number": 0
+        },
+        {
+            "name": "warunki_komisji",
+            "type": "choice",
+            "options": [
+                {
+                    "option": "sektor_transportu",
+                    "type": "list",
+                    "subfields": [
+                        {
+                            "coordinates": [
+                                145,
+                                114,
+                                187,
+                                161
+                            ],
+                            "name": "tick_LEGACYFUNC",
+                            "type": "text",
+                            "page_number": 1
+                        },
+                        {
+                            "name": "tak_nie",
+                            "type": "choice",
+                            "options": [
+                                {
+                                    "option": "tak",
+                                    "coordinates": [
+                                        1244,
+                                        205,
+                                        1286,
+                                        247
+                                    ],
+                                    "name": "tick_LEGACYFUNC",
+                                    "type": "text",
+                                    "page_number": 1
+                                },
+                                {
+                                    "option": "nie",
+                                    "coordinates": [
+                                        1374,
+                                        205,
+                                        1418,
+                                        247
+                                    ],
+                                    "name": "tick_LEGACYFUNC",
+                                    "type": "text",
+                                    "page_number": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "option": "ogolny_gospodarczy",
+                    "type": "list",
+                    "subfields": [
+                        {
+                            "name": "tick_LEGACYFUNC",
+                            "coordinates": [
+                                142,
+                                350,
+                                187,
+                                395
+                            ],
+                            "type": "text",
+                            "page_number": 1
+                        },
+                        {
+                            "name": "opis_uslugi",
+                            "coordinates": [
+                                187,
+                                491,
+                                1463,
+                                662
+                            ],
+                            "type": "text",
+                            "page_number": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "imie_nazwisko_organ",
+            "coordinates": [
+                145,
+                809,
+                712,
+                851
+            ],
+            "type": "text",
+            "page_number": 1
+        },
+        {
+            "name": "stanowisko_sluzbowe",
+            "coordinates": [
+                145,
+                897,
+                715,
+                940
+            ],
+            "type": "text",
+            "page_number": 1
+        },
+        {
+            "name": "imie_nazwisko_organ",
+            "coordinates": [
+                808,
+                806,
+                1505,
+                940
+            ],
+            "type": "text",
+            "page_number": 1
+        }
+    ]
+}

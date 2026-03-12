@@ -1,0 +1,155 @@
+{
+    "files": [
+        {
+            "filename": "de_minimis_2.txt",
+            "hash": "49606603a77cc94ebf588066c553bae8274ef7d1ee7c51a1d63f8cf55ad22943",
+            "timestamp": "2024-11-27_12-37-13",
+            "entities": [
+                "nazwa",
+                "stanowisko_sluzbowe",
+                "adres_przedsiebiorcy",
+                "kwota_pomocy_euro",
+                "data_podpisu",
+                "data_wniosku",
+                "imie_nazwisko",
+                "kwota_pomocy_pln"
+            ]
+        },
+        {
+            "filename": "de_minimis_3.txt",
+            "hash": "00fc1ce84fc90353807ba8f5ee68eae56b30b8cbc49b8c00a244914b57dcb390",
+            "timestamp": "2024-11-27_12-37-13",
+            "entities": [
+                "data_pomocy_2",
+                "data_pomocy",
+                "organ_pomagajacy",
+                "kwota_pomocy_pln_suma",
+                "tick_LEGACYFUNC",
+                "kwota_pomocy_euro",
+                "organ_pomagajacy_2",
+                "kwota_pomocy_pln_2",
+                "adres_beneficjent",
+                "podstawa_prawna_2",
+                "data_podpisu",
+                "imie_nazwisko_beneficjent",
+                "kwota_pomocy_euro_suma",
+                "podstawa_prawna",
+                "kwota_pomocy_euro_2",
+                "kwota_pomocy_pln"
+            ]
+        },
+        {
+            "filename": "de_minimis_4.txt",
+            "hash": "e546e61433e340441cb97a65fe503fd8151164e19e58cdbfc63c408bd851f936",
+            "timestamp": "2024-11-27_12-37-13",
+            "entities": [
+                "data_pomocy_2",
+                "data_pomocy",
+                "organ_pomagajacy",
+                "kwota_pomocy_pln_suma",
+                "tick_LEGACYFUNC",
+                "kwota_pomocy_euro",
+                "organ_pomagajacy_2",
+                "kwota_pomocy_pln_2",
+                "podstawa_prawna_2",
+                "imie_nazwisko_beneficjent",
+                "kwota_pomocy_euro_suma",
+                "podstawa_prawna",
+                "kwota_pomocy_euro_2",
+                "kwota_pomocy_pln"
+            ]
+        },
+        {
+            "filename": "de_minimis_ZUS.txt",
+            "hash": "4b46cb97860c30641ab66be845b91f951d1f8ec26fe5c439cda073a2a521a2b0",
+            "timestamp": "2024-11-27_12-37-13",
+            "entities": [
+                "nip_organu",
+                "tick_LEGACYFUNC",
+                "adres_wspolnik",
+                "imie_nazwisko_wspolnik",
+                "organ_pomagajacy",
+                "nip_wspolnik",
+                "data_wniosku",
+                "podstawa_prawna",
+                "adres_organu",
+                "stanowisko_sluzbowe",
+                "numer_zaswiadczenia_stare",
+                "adres_beneficjent",
+                "imie_nazwisko_beneficjent",
+                "kwota_pomocy_euro",
+                "kwota_pomocy_pln",
+                "data_wniosku_stare",
+                "numer_zaswiadczenia",
+                "imie_nazwisko_organ",
+                "data_pomocy",
+                "opis_uslugi",
+                "nip_beneficjent"
+            ]
+        },
+        {
+            "filename": "de_minimis_1.txt",
+            "hash": "ab716cd3938f2da7336e6ad19be835620556d67ea2fb249d00baa621e828b4c4",
+            "timestamp": "2025-03-05_11-26-45",
+            "entities": [
+                "data_pomocy",
+                "imie_nazwisko_beneficjent",
+                "kwota_pomocy_euro"
+            ]
+        },
+        {
+            "filename": "de_minimis_ZUS_RPD_1.txt",
+            "hash": "2c194282ace2774bdf470c422fd731e3d9c918ffec850b60fa3d958c9b1ed98f",
+            "timestamp": "2025-03-05_11-26-45",
+            "entities": [
+                "kwota_pomocy_pln_3",
+                "nazwisko_beneficjent",
+                "data_urodzenia_beneficjent",
+                "organ_pomagajacy_5",
+                "kwota_pomocy_euro",
+                "data_pomocy_3",
+                "data_pomocy_4",
+                "kwota_pomocy_pln_suma_2",
+                "nr_tozsamosci_beneficjent",
+                "data_pomocy_5",
+                "data_podpisu",
+                "data_pomocy_2",
+                "kwota_pomocy_euro_5",
+                "kwota_pomocy_euro_suma_2",
+                "kwota_pomocy_pln_2",
+                "organ_pomagajacy",
+                "kwota_pomocy_pln_5",
+                "imie_beneficjent",
+                "kwota_pomocy_euro_2",
+                "organ_pomagajacy_2",
+                "kwota_pomocy_pln",
+                "kwota_pomocy_euro_3",
+                "nazwa_firmy_beneficjent",
+                "data_pomocy",
+                "nip_beneficjent",
+                "kwota_pomocy_euro_4",
+                "organ_pomagajacy_4",
+                "regon_9_beneficjent",
+                "kwota_pomocy_euro_suma",
+                "organ_pomagajacy_3",
+                "regon_14_beneficjent",
+                "kwota_pomocy_pln_4",
+                "pesel_beneficjent",
+                "tick_LEGACYFUNC",
+                "kwota_pomocy_pln_suma"
+            ]
+        },
+        {
+            "filename": "output.json",
+            "hash": "74a8144954f4678dac0da698680749321a30478edc0ff78f02481051ae510371",
+            "timestamp": "2025-03-05_11-26-45",
+            "entities": []
+        },
+        {
+            "filename": "test.ipynb",
+            "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "timestamp": "2025-03-05_11-26-45",
+            "entities": []
+        }
+    ]
+}

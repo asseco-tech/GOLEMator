@@ -1,0 +1,304 @@
+{
+    "number_of_pages": 1,
+    "page_path_folder": "../images/",
+    "page_path_list": [
+        "de_minimis_4.png"
+    ],
+    "entities_list": [
+        {
+            "name": "imie_nazwisko_beneficjent",
+            "coordinates": [
+                413,
+                416,
+                1318,
+                460
+            ],
+            "type": "text",
+            "page_number": 0
+        },
+        {
+            "name": "przyznano_czy_nie",
+            "type": "choice",
+            "options": [
+                {
+                    "option": "TAK",
+                    "coordinates": [
+                        200,
+                        575,
+                        244,
+                        611
+                    ],
+                    "name": "tick_LEGACYFUNC",
+                    "type": "text",
+                    "page_number": 0
+                },
+                {
+                    "option": "NIE",
+                    "coordinates": [
+                        200,
+                        719,
+                        244,
+                        755
+                    ],
+                    "name": "tick_LEGACYFUNC",
+                    "type": "text",
+                    "page_number": 0
+                }
+            ]
+        },
+        {
+            "name": "pomoce_de_minimis",
+            "type": "list",
+            "subfields": [
+                {
+                    "name": "pomoc1",
+                    "type": "list",
+                    "subfields": [
+                        {
+                            "name": "organ_pomagajacy",
+                            "coordinates": [
+                                271,
+                                1000,
+                                546,
+                                1052
+                            ],
+                            "type": "text",
+                            "page_number": 0
+                        },
+                        {
+                            "name": "podstawa_prawna",
+                            "coordinates": [
+                                547,
+                                1000,
+                                847,
+                                1052
+                            ],
+                            "type": "text",
+                            "page_number": 0
+                        },
+                        {
+                            "name": "data_pomocy",
+                            "type": "complex",
+                            "subfields": [
+                                {
+                                    "name": "day",
+                                    "coordinates": [
+                                        860,
+                                        1010,
+                                        903,
+                                        1040
+                                    ],
+                                    "type": "text",
+                                    "char_range": [
+                                        8,
+                                        10
+                                    ],
+                                    "page_number": 0
+                                },
+                                {
+                                    "name": "month",
+                                    "coordinates": [
+                                        904,
+                                        1010,
+                                        970,
+                                        1040
+                                    ],
+                                    "type": "text",
+                                    "char_range": [
+                                        4,
+                                        7
+                                    ],
+                                    "page_number": 0
+                                },
+                                {
+                                    "name": "year",
+                                    "coordinates": [
+                                        970,
+                                        1010,
+                                        1050,
+                                        1040
+                                    ],
+                                    "type": "text",
+                                    "char_range": [
+                                        0,
+                                        3
+                                    ],
+                                    "page_number": 0
+                                }
+                            ]
+                        },
+                        {
+                            "name": "kwota_pomocy_pln",
+                            "coordinates": [
+                                1072,
+                                1005,
+                                1258,
+                                1052
+                            ],
+                            "type": "text",
+                            "page_number": 0
+                        },
+                        {
+                            "name": "kwota_pomocy_euro",
+                            "coordinates": [
+                                1260,
+                                1005,
+                                1446,
+                                1052
+                            ],
+                            "type": "text",
+                            "page_number": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "pomoc2",
+                    "type": "choice",
+                    "options": [
+                        {
+                            "option": "puste",
+                            "coordinates": [],
+                            "type": "empty",
+                            "page_number": 0
+                        },
+                        {
+                            "option": "wypelnione",
+                            "coordinates": [],
+                            "type": "list",
+                            "subfields": [
+                                {
+                                    "name": "organ_pomagajacy_2",
+                                    "coordinates": [
+                                        271,
+                                        1056,
+                                        546,
+                                        1109
+                                    ],
+                                    "type": "text",
+                                    "page_number": 0
+                                },
+                                {
+                                    "name": "podstawa_prawna_2",
+                                    "coordinates": [
+                                        547,
+                                        1056,
+                                        847,
+                                        1109
+                                    ],
+                                    "type": "text",
+                                    "page_number": 0
+                                },
+                                {
+                                    "name": "data_pomocy_2",
+                                    "type": "complex",
+                                    "subfields": [
+                                        {
+                                            "name": "day",
+                                            "coordinates": [
+                                                860,
+                                                1056,
+                                                903,
+                                                1109
+                                            ],
+                                            "type": "text",
+                                            "char_range": [
+                                                8,
+                                                10
+                                            ],
+                                            "page_number": 0
+                                        },
+                                        {
+                                            "name": "month",
+                                            "coordinates": [
+                                                904,
+                                                1056,
+                                                970,
+                                                1109
+                                            ],
+                                            "type": "text",
+                                            "char_range": [
+                                                4,
+                                                7
+                                            ],
+                                            "page_number": 0
+                                        },
+                                        {
+                                            "name": "year",
+                                            "coordinates": [
+                                                970,
+                                                1060,
+                                                1050,
+                                                1109
+                                            ],
+                                            "type": "text",
+                                            "char_range": [
+                                                0,
+                                                3
+                                            ],
+                                            "page_number": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "name": "kwota_pomocy_pln_2",
+                                    "coordinates": [
+                                        1072,
+                                        1056,
+                                        1258,
+                                        1109
+                                    ],
+                                    "type": "text",
+                                    "page_number": 0
+                                },
+                                {
+                                    "name": "kwota_pomocy_euro_2",
+                                    "coordinates": [
+                                        1260,
+                                        1056,
+                                        1446,
+                                        1109
+                                    ],
+                                    "type": "text",
+                                    "page_number": 0
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "kwota_pomocy_pln_suma",
+            "coordinates": [
+                1072,
+                1207,
+                1258,
+                1324
+            ],
+            "type": "text",
+            "page_number": 0
+        },
+        {
+            "name": "kwota_pomocy_euro_suma",
+            "coordinates": [
+                1260,
+                1207,
+                1446,
+                1324
+            ],
+            "type": "text",
+            "page_number": 0
+        },
+        {
+            "name": "imie_nazwisko_beneficjent",
+            "coordinates": [
+                1083,
+                1555,
+                1390,
+                1613
+            ],
+            "type": "text",
+            "page_number": 0
+        }
+    ]
+}

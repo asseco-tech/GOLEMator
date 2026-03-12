@@ -1,0 +1,12 @@
+Oświadczenie o otrzymaniu pomocy de minimis Pełna nazwa (firma) albo imię i nazwisko oraz adres zamieszkania lub siedziba podmiotu podmiotu ubiegającego się o pomoc de minimis: {imie_nazwisko_beneficjent} {adres_beneficjent} oświadczam, że w okresie obejmującym bieżący rok podatkowy (obrotowy) oraz dwa poprzedzające go lata podatkowe (obrotowe)1: - otrzymałem/firma otrzymała pomoc publiczną przyznawaną zgodnie z zasadą de minimis w szczególności w myśl rozporządzenia Komisji (UE) Nr 1407/2013 z dnia 18 grudnia 2013 r. w sprawie stosowania art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej do pomocy de minimis (Dz.Urz. UE L 352 z 24.12.2013 r.). - otrzymałem pomoc publiczną jako wspólnik spółki cywilnej, jawnej, komandytowej, partnerskiej albo komandytowo-akcyjnej (niebędący akcjonariuszem),przyznawaną zgodnie z zasadą de minimis w szczególności w myśl rozporządzenia Komisji (UE) Nr 1407/2013 z dnia 18 grudnia 2013 r. w sprawie stosowania art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej do pomocy de minimis (Dz.Urz. UE L 352 z 24.12. 2013 r.) w związku z działalnością prowadzoną przez tę spółkę 2.
+| Lp. | Podmiot udzielający pomocy| Podstawa prawna otrzymanej pomocy | Dzień udzielenia pomocy (dzień-miesiąc-rok) | Wartość pomocy brutto | Wartość pomocy brutto |
+|:------|:----------------------------------|:----------------------------------------------|:----------------------------------------------|:------------------------|:------------------------|
+| Lp. | Podmiot udzielający pomocy| Podstawa prawna otrzymanej pomocy | Dzień udzielenia pomocy (dzień-miesiąc-rok) | w PLN | w EUR |
+| | {organ_pomagajacy} | {podstawa_prawna} | {data_pomocy} | {kwota_pomocy_pln} | {kwota_pomocy_euro} |
+| | {organ_pomagajacy_2} | {podstawa_prawna_2} | {data_pomocy_2} | {kwota_pomocy_pln_2} | {kwota_pomocy_euro_2} |
+| | | | | | |
+| | | | | | |
+Łączna wartość
+de minimis {kwota_pomocy_pln_suma} {kwota_pomocy_euro_suma} \n
+Powyższe oświadczenie składam świadomy/a odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 1 ustawy z dnia 06 czerwca 1997r. Kodeks Karny (Dz. U. z 1997 r. Nr 88, poz. 553 ze zm.).  
+{imie_nazwisko_beneficjent} (data) {data_podpisu} (podpis) 1) Należy poniżej zaznaczyć odpowiednie pole. 2) Dotyczy wspólników spółki cywilnej, jawnej, komandytowej albo komandytowo-akcyjnej (niebędących akcjonariuszami)w przypadku, gdy wnioskodawcą jest spółka. {tick_LEGACYFUNC}

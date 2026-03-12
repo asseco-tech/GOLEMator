@@ -1,0 +1,104 @@
+{
+    "template_name": "formularz_funkcjonowania",
+    "doc_type": "formularz_funkcjonowania",
+    "entities": {
+        "imie_nazwisko_1": "imie_nazwisko_pacjenta",
+        "pesel_1": "cyfra_pesel_1",
+        "pesel_2": "cyfra_pesel_2",
+        "pesel_3": "cyfra_pesel_3",
+        "pesel_4": "cyfra_pesel_4",
+        "pesel_5": "cyfra_pesel_5",
+        "pesel_6": "cyfra_pesel_6",
+        "pesel_7": "cyfra_pesel_7",
+        "pesel_8": "cyfra_pesel_8",
+        "pesel_9": "cyfra_pesel_9",
+        "pesel_10": "cyfra_pesel_10",
+        "pesel_11": "cyfra_pesel_11",
+        "X_1_1": "01_checkbox_wymaga_stalej_opieki",
+        "X_1_2": "01_checkbox_wymaga_czesciowej_pomocy",
+        "X_1_3": "01_checkbox_samodzielny",
+        "X_2_1": "02_checkbox_wymaga_stalej_opieki",
+        "X_2_2": "02_checkbox_wymaga_czesciowej_pomocy",
+        "X_2_3": "02_checkbox_samodzielny",
+        "X_3_1": "03_checkbox_wymaga_stalej_opieki",
+        "X_3_2": "03_checkbox_wymaga_czesciowej_pomocy",
+        "X_3_3": "03_checkbox_samodzielny",
+        "X_4_1": "04_checkbox_stale_korzysta",
+        "X_4_2": "04_checkbox_okresowo_korzysta",
+        "X_4_3": "04_checkbox_nie_korzysta",
+        "X_5_1": "05_checkbox_poziom_komunikacji_uniemozliwia_wyrazanie_potrzeb",
+        "X_5_2": "05_checkbox_poziom_komunikacji_ogranicza_wyrazanie_potrzeb",
+        "X_5_3": "05_checkbox_poziom_komunikacji_pozwala_wyrazac_potrzeby",
+        "X_6_1": "06_checkbox_nie_moze_pozostac_sam",
+        "X_6_2": "06_checkbox_moze_pozostac_sam_z_ograniczeniami",
+        "X_6_3": "06_checkbox_moze_pozostac_sam",
+        "X_7_1": "07_checkbox_niewlasciwie_ocenia_sytuacje_zagrozenia",
+        "X_7_2": "07_checkbox_sporadycznie_niewlasciwie_ocenia_sytuacje_zagrozenia",
+        "X_7_3": "07_checkbox_wlasciwie_ocenia_sytuacje_zagrozenia",
+        "X_8_1": "08_checkbox_wykazuje_agresje_kilka_razy_w_miesiacu",
+        "X_8_2": "08_checkbox_wykazuje_agresje_kilka_razy_w_roku",
+        "X_8_3": "08_checkbox_nie_wykazuje_agresji",
+        "X_9_1": "09_checkbox_nie_porusza_sie_samodzielnie",
+        "X_9_2": "09_checkbox_porusza_sie_Z_ograniczeniami",
+        "X_9_3": "09_checkbox_porusza_sie_samodzielnie",
+        "X_10_1": " 10_checkbox_nie_planuje_samodzielnie_dzialan",
+        "X_10_2": "10_checkbox_z_pomoca_planuje_samodzielnie_dzialania",
+        "X_10_3": "10_checkbox_samodzielnie_planuje_dzialania",
+        "miejscowosc": "miejscowosc_wystawienia_raportu",
+        "data_1": "dzien_wystawienia",
+        "podpis_1": "podpis_osoby_wystawiajacej_raport"
+    },
+    "group_of_dependent_entities": {
+        "punkt_pierwszy": [
+            "X_1_1",
+            "X_1_2",
+            "X_1_3"
+        ],
+        "punkt_drugi": [
+            "X_2_1",
+            "X_2_2",
+            "X_2_3"
+        ],
+        "punkt_trzeci": [
+            "X_3_1",
+            "X_3_2",
+            "X_3_3"
+        ],
+        "punkt_czwarty": [
+            "X_4_1",
+            "X_4_2",
+            "X_4_3"
+        ],
+        "punkt_piaty": [
+            "X_5_1",
+            "X_5_2",
+            "X_5_3"
+        ],
+        "punkt_szosty": [
+            "X_6_1",
+            "X_6_2",
+            "X_6_3"
+        ],
+        "punkt_siodmy": [
+            "X_7_1",
+            "X_7_2",
+            "X_7_3"
+        ],
+        "punkt_osmy": [
+            "X_8_1",
+            "X_8_2",
+            "X_8_3"
+        ],
+        "punkt_dziewiaty": [
+            "X_9_1",
+            "X_9_2",
+            "X_9_3"
+        ],
+        "punkt_dziesiaty": [
+            "X_10_1",
+            "X_10_2",
+            "X_10_3"
+        ]
+
+    }
+}

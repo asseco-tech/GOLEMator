@@ -1,0 +1,53 @@
+{
+    "number_of_pages": 1,
+    "page_path_folder": "../images/",
+    "page_path_list": [
+        "de_minimis_1.png"
+    ],
+    "entities_list": [
+        {
+            "name": "imie_nazwisko_beneficjent",
+            "coordinates": [
+                516,
+                362,
+                989,
+                409
+            ],
+            "type": "text",
+            "page_number": 0
+        },
+        {
+            "name": "imie_nazwisko_beneficjent",
+            "coordinates": [
+                552,
+                1227,
+                885,
+                1274
+            ],
+            "type": "text",
+            "page_number": 0
+        },
+        {
+            "name": "kwota_pomocy_euro",
+            "coordinates": [
+                198,
+                785,
+                513,
+                821
+            ],
+            "type": "text",
+            "page_number": 0
+        },
+        {
+            "name": "data_pomocy",
+            "coordinates": [
+                278,
+                1302,
+                586,
+                1331
+            ],
+            "type": "text",
+            "page_number": 0
+        }
+    ]
+}

@@ -1,0 +1,857 @@
+{
+    "number_of_pages": 2,
+    "page_path_folder": "../images/",
+    "page_path_list": [
+        "de_minimis_ZUS_RPD_1-1.png",
+        "de_minimis_ZUS_RPD_1-2.png"
+    ],
+    "entities_list": [
+        {
+            "name": "de_minimis_zwykle_rolnictwo_rybolowstwo",
+            "type": "choice",
+            "options": [
+                {
+                    "option": "zwykle",
+                    "coordinates": [
+                        465,
+                        437,
+                        515,
+                        481
+                    ],
+                    "name": "tick_LEGACYFUNC",
+                    "type": "text",
+                    "page_number": 0
+                },
+                {
+                    "option": "rolnictwo",
+                    "coordinates": [
+                        465,
+                        509,
+                        515,
+                        553
+                    ],
+                    "name": "tick_LEGACYFUNC",
+                    "type": "text",
+                    "page_number": 0
+                },
+                {
+                    "option": "rybolowstwo",
+                    "coordinates": [
+                        465,
+                        584,
+                        515,
+                        628
+                    ],
+                    "name": "tick_LEGACYFUNC",
+                    "type": "text",
+                    "page_number": 0
+                }
+            ]
+        },
+        {
+            "name": "nip_beneficjent",
+            "coordinates": [
+                663,
+                994,
+                1159,
+                1038
+            ],
+            "type": "rectangles",
+            "n_rectangles": 10,
+            "page_number": 0
+        },
+        {
+            "name": "regon_albo_pesel_beneficjent",
+            "type": "choice",
+            "options": [
+                {
+                    "option": "regon_9",
+                    "coordinates": [
+                        663,
+                        1114,
+                        1109,
+                        1159
+                    ],
+                    "name": "regon_9_beneficjent",
+                    "type": "rectangles",
+                    "n_rectangles": 9,
+                    "page_number": 0
+                },
+                {
+                    "option": "regon_14",
+                    "coordinates": [
+                        663,
+                        1114,
+                        1358,
+                        1159
+                    ],
+                    "name": "regon_14_beneficjent",
+                    "type": "rectangles",
+                    "n_rectangles": 14,
+                    "page_number": 0
+                },
+                {
+                    "option": "pesel",
+                    "coordinates": [
+                        663,
+                        1114,
+                        1209,
+                        1159
+                    ],
+                    "name": "pesel_beneficjent",
+                    "type": "rectangles",
+                    "n_rectangles": 11,
+                    "page_number": 0
+                }
+            ]
+        },
+        {
+            "name": "pesel_beneficjent",
+            "type": "rectangles",
+            "n_rectangles": 11,
+            "coordinates": [
+                663,
+                1238,
+                1209,
+                1279
+            ],
+            "page_number": 0
+        },
+        {
+            "name": "data_urodzenia_beneficjent",
+            "type": "complex",
+            "subfields": [
+                {
+                    "coordinates": [
+                        663,
+                        1334,
+                        762,
+                        1376
+                    ],
+                    "type": "rectangles",
+                    "n_rectangles": 2,
+                    "char_range": [
+                        8,
+                        10
+                    ],
+                    "page_number": 0
+                },
+                {
+                    "coordinates": [
+                        765,
+                        1334,
+                        862,
+                        1376
+                    ],
+                    "type": "rectangles",
+                    "n_rectangles": 2,
+                    "char_range": [
+                        5,
+                        6
+                    ],
+                    "page_number": 0
+                },
+                {
+                    "coordinates": [
+                        861,
+                        1334,
+                        1058,
+                        1376
+                    ],
+                    "type": "rectangles",
+                    "n_rectangles": 4,
+                    "char_range": [
+                        0,
+                        3
+                    ],
+                    "page_number": 0
+                }
+            ]
+        },
+        {
+            "name": "nr_tozsamosci_beneficjent",
+            "type": "text",
+            "coordinates": [
+                663,
+                1534,
+                1534,
+                1574
+            ],
+            "page_number": 0
+        },
+        {
+            "name": "imie_beneficjent",
+            "type": "text",
+            "coordinates": [
+                663,
+                1608,
+                1534,
+                1645
+            ],
+            "page_number": 0
+        },
+        {
+            "name": "nazwisko_beneficjent",
+            "type": "text",
+            "coordinates": [
+                663,
+                1684,
+                1534,
+                1721
+            ],
+            "page_number": 0
+        },
+        {
+            "name": "nazwa_firmy_beneficjent",
+            "type": "text",
+            "coordinates": [
+                663,
+                1758,
+                1534,
+                1797
+            ],
+            "page_number": 0
+        },
+        {
+            "name": "ostatnie_3_lata",
+            "type": "choice",
+            "options": [
+                {
+                    "option": "nie",
+                    "name": "empty_field",
+                    "type": "empty",
+                    "page_number": 1
+                },
+                {
+                    "option": "tak",
+                    "type": "list",
+                    "subfields": [
+                        {
+                            "name": "tick_LEGACYFUNC",
+                            "type": "text",
+                            "coordinates": [
+                                118,
+                                417,
+                                165,
+                                460
+                            ],
+                            "page_number": 1
+                        },
+                        {
+                            "name": "pomoce",
+                            "type": "list",
+                            "subfields": [
+                                {
+                                    "name": "PIERWSZA_LINIA",
+                                    "type": "list",
+                                    "subfields": [
+                                        {
+                                            "name": "organ_pomagajacy",
+                                            "type": "text",
+                                            "coordinates": [
+                                                345,
+                                                483,
+                                                935,
+                                                527
+                                            ],
+                                            "page_number": 1
+                                        },
+                                        {
+                                            "name": "data_pomocy",
+                                            "type": "complex",
+                                            "subfields": [
+                                                {
+                                                    "coordinates": [
+                                                        1137,
+                                                        487,
+                                                        1236,
+                                                        527
+                                                    ],
+                                                    "type": "rectangles",
+                                                    "n_rectangles": 2,
+                                                    "char_range": [
+                                                        8,
+                                                        10
+                                                    ],
+                                                    "page_number": 1
+                                                },
+                                                {
+                                                    "coordinates": [
+                                                        1239,
+                                                        487,
+                                                        1336,
+                                                        527
+                                                    ],
+                                                    "type": "rectangles",
+                                                    "n_rectangles": 2,
+                                                    "char_range": [
+                                                        5,
+                                                        6
+                                                    ],
+                                                    "page_number": 1
+                                                },
+                                                {
+                                                    "coordinates": [
+                                                        1335,
+                                                        487,
+                                                        1532,
+                                                        527
+                                                    ],
+                                                    "type": "rectangles",
+                                                    "n_rectangles": 4,
+                                                    "char_range": [
+                                                        0,
+                                                        3
+                                                    ],
+                                                    "page_number": 1
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "name": "kwota_pomocy_pln",
+                                            "type": "text",
+                                            "coordinates": [
+                                                392,
+                                                558,
+                                                736,
+                                                598
+                                            ],
+                                            "page_number": 1
+                                        },
+                                        {
+                                            "name": "kwota_pomocy_euro",
+                                            "type": "text",
+                                            "coordinates": [
+                                                1185,
+                                                558,
+                                                1532,
+                                                598
+                                            ],
+                                            "page_number": 1
+                                        },
+                                        {
+                                            "name": "czy_druga",
+                                            "type": "choice",
+                                            "options": [
+                                                {
+                                                    "name": "empty_field",
+                                                    "type": "empty",
+                                                    "page_number": 1
+                                                },
+                                                {
+                                                    "name": "DRUGA_LINIA",
+                                                    "type": "list",
+                                                    "subfields": [
+                                                        {
+                                                            "name": "organ_pomagajacy_2",
+                                                            "type": "text",
+                                                            "coordinates": [
+                                                                345,
+                                                                625,
+                                                                935,
+                                                                669
+                                                            ],
+                                                            "page_number": 1
+                                                        },
+                                                        {
+                                                            "name": "data_pomocy_2",
+                                                            "type": "complex",
+                                                            "subfields": [
+                                                                {
+                                                                    "coordinates": [
+                                                                        1137,
+                                                                        625,
+                                                                        1236,
+                                                                        669
+                                                                    ],
+                                                                    "type": "rectangles",
+                                                                    "n_rectangles": 2,
+                                                                    "char_range": [
+                                                                        8,
+                                                                        10
+                                                                    ],
+                                                                    "page_number": 1
+                                                                },
+                                                                {
+                                                                    "coordinates": [
+                                                                        1239,
+                                                                        625,
+                                                                        1336,
+                                                                        669
+                                                                    ],
+                                                                    "type": "rectangles",
+                                                                    "n_rectangles": 2,
+                                                                    "char_range": [
+                                                                        5,
+                                                                        6
+                                                                    ],
+                                                                    "page_number": 1
+                                                                },
+                                                                {
+                                                                    "coordinates": [
+                                                                        1335,
+                                                                        625,
+                                                                        1532,
+                                                                        669
+                                                                    ],
+                                                                    "type": "rectangles",
+                                                                    "n_rectangles": 4,
+                                                                    "char_range": [
+                                                                        0,
+                                                                        3
+                                                                    ],
+                                                                    "page_number": 1
+                                                                }
+                                                            ]
+                                                        },
+                                                        {
+                                                            "name": "kwota_pomocy_pln_2",
+                                                            "type": "text",
+                                                            "coordinates": [
+                                                                392,
+                                                                695,
+                                                                736,
+                                                                737
+                                                            ],
+                                                            "page_number": 1
+                                                        },
+                                                        {
+                                                            "name": "kwota_pomocy_euro_2",
+                                                            "type": "text",
+                                                            "coordinates": [
+                                                                1190,
+                                                                695,
+                                                                1532,
+                                                                737
+                                                            ],
+                                                            "page_number": 1
+                                                        },
+                                                        {
+                                                            "name": "czy_trzecia",
+                                                            "type": "choice",
+                                                            "options": [
+                                                                {
+                                                                    "name": "empty_field",
+                                                                    "type": "empty",
+                                                                    "page_number": 1
+                                                                },
+                                                                {
+                                                                    "name": "TRZECIA_LINIA",
+                                                                    "type": "list",
+                                                                    "subfields": [
+                                                                        {
+                                                                            "name": "organ_pomagajacy_3",
+                                                                            "type": "text",
+                                                                            "coordinates": [
+                                                                                345,
+                                                                                765,
+                                                                                935,
+                                                                                809
+                                                                            ],
+                                                                            "page_number": 1
+                                                                        },
+                                                                        {
+                                                                            "name": "data_pomocy_3",
+                                                                            "type": "complex",
+                                                                            "subfields": [
+                                                                                {
+                                                                                    "coordinates": [
+                                                                                        1137,
+                                                                                        765,
+                                                                                        1236,
+                                                                                        809
+                                                                                    ],
+                                                                                    "type": "rectangles",
+                                                                                    "n_rectangles": 2,
+                                                                                    "char_range": [
+                                                                                        8,
+                                                                                        10
+                                                                                    ],
+                                                                                    "page_number": 1
+                                                                                },
+                                                                                {
+                                                                                    "coordinates": [
+                                                                                        1239,
+                                                                                        765,
+                                                                                        1336,
+                                                                                        809
+                                                                                    ],
+                                                                                    "type": "rectangles",
+                                                                                    "n_rectangles": 2,
+                                                                                    "char_range": [
+                                                                                        5,
+                                                                                        6
+                                                                                    ],
+                                                                                    "page_number": 1
+                                                                                },
+                                                                                {
+                                                                                    "coordinates": [
+                                                                                        1335,
+                                                                                        765,
+                                                                                        1532,
+                                                                                        809
+                                                                                    ],
+                                                                                    "type": "rectangles",
+                                                                                    "n_rectangles": 4,
+                                                                                    "char_range": [
+                                                                                        0,
+                                                                                        3
+                                                                                    ],
+                                                                                    "page_number": 1
+                                                                                }
+                                                                            ]
+                                                                        },
+                                                                        {
+                                                                            "name": "kwota_pomocy_pln_3",
+                                                                            "type": "text",
+                                                                            "coordinates": [
+                                                                                392,
+                                                                                830,
+                                                                                736,
+                                                                                880
+                                                                            ],
+                                                                            "page_number": 1
+                                                                        },
+                                                                        {
+                                                                            "name": "kwota_pomocy_euro_3",
+                                                                            "type": "text",
+                                                                            "coordinates": [
+                                                                                1190,
+                                                                                830,
+                                                                                1532,
+                                                                                880
+                                                                            ],
+                                                                            "page_number": 1
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ]
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "name": "kwota_pomocy_pln_suma",
+                            "type": "text",
+                            "coordinates": [
+                                395,
+                                1183,
+                                735,
+                                1224
+                            ],
+                            "page_number": 1
+                        },
+                        {
+                            "name": "kwota_pomocy_euro_suma",
+                            "type": "text",
+                            "coordinates": [
+                                1138,
+                                1183,
+                                1430,
+                                1224
+                            ],
+                            "page_number": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "bierzace_2_lata",
+            "type": "list",
+            "subfields": [
+                {
+                    "name": "PIERWSZA_LINIA",
+                    "type": "list",
+                    "subfields": [
+                        {
+                            "name": "tick_LEGACYFUNC",
+                            "type": "text",
+                            "coordinates": [
+                                118,
+                                1252,
+                                165,
+                                1295
+                            ],
+                            "page_number": 1
+                        },
+                        {
+                            "name": "organ_pomagajacy_4",
+                            "type": "text",
+                            "coordinates": [
+                                346,
+                                1321,
+                                935,
+                                1360
+                            ],
+                            "page_number": 1
+                        },
+                        {
+                            "name": "data_pomocy_4",
+                            "type": "complex",
+                            "subfields": [
+                                {
+                                    "coordinates": [
+                                        1137,
+                                        1321,
+                                        1236,
+                                        1360
+                                    ],
+                                    "type": "rectangles",
+                                    "n_rectangles": 2,
+                                    "char_range": [
+                                        8,
+                                        10
+                                    ],
+                                    "page_number": 1
+                                },
+                                {
+                                    "coordinates": [
+                                        1239,
+                                        1321,
+                                        1336,
+                                        1360
+                                    ],
+                                    "type": "rectangles",
+                                    "n_rectangles": 2,
+                                    "char_range": [
+                                        5,
+                                        6
+                                    ],
+                                    "page_number": 1
+                                },
+                                {
+                                    "coordinates": [
+                                        1335,
+                                        1321,
+                                        1532,
+                                        1360
+                                    ],
+                                    "type": "rectangles",
+                                    "n_rectangles": 4,
+                                    "char_range": [
+                                        0,
+                                        3
+                                    ],
+                                    "page_number": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "kwota_pomocy_pln_4",
+                            "type": "text",
+                            "coordinates": [
+                                392,
+                                1390,
+                                736,
+                                1430
+                            ],
+                            "page_number": 1
+                        },
+                        {
+                            "name": "kwota_pomocy_euro_4",
+                            "type": "text",
+                            "coordinates": [
+                                1190,
+                                1390,
+                                1532,
+                                1430
+                            ],
+                            "page_number": 1
+                        },
+                        {
+                            "name": "czy_druga",
+                            "type": "choice",
+                            "options": [
+                                {
+                                    "name": "empty_field",
+                                    "type": "empty",
+                                    "page_number": 1
+                                },
+                                {
+                                    "name": "DRUGA_LINIA",
+                                    "type": "list",
+                                    "subfields": [
+                                        {
+                                            "name": "organ_pomagajacy_5",
+                                            "type": "text",
+                                            "coordinates": [
+                                                346,
+                                                1457,
+                                                935,
+                                                1500
+                                            ],
+                                            "page_number": 1
+                                        },
+                                        {
+                                            "name": "data_pomocy_5",
+                                            "type": "complex",
+                                            "subfields": [
+                                                {
+                                                    "coordinates": [
+                                                        1137,
+                                                        1460,
+                                                        1236,
+                                                        1495
+                                                    ],
+                                                    "type": "rectangles",
+                                                    "n_rectangles": 2,
+                                                    "char_range": [
+                                                        8,
+                                                        10
+                                                    ],
+                                                    "page_number": 1
+                                                },
+                                                {
+                                                    "coordinates": [
+                                                        1239,
+                                                        1460,
+                                                        1336,
+                                                        1495
+                                                    ],
+                                                    "type": "rectangles",
+                                                    "n_rectangles": 2,
+                                                    "char_range": [
+                                                        5,
+                                                        6
+                                                    ],
+                                                    "page_number": 1
+                                                },
+                                                {
+                                                    "coordinates": [
+                                                        1335,
+                                                        1460,
+                                                        1532,
+                                                        1495
+                                                    ],
+                                                    "type": "rectangles",
+                                                    "n_rectangles": 4,
+                                                    "char_range": [
+                                                        0,
+                                                        3
+                                                    ],
+                                                    "page_number": 1
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "name": "kwota_pomocy_pln_5",
+                                            "type": "text",
+                                            "coordinates": [
+                                                392,
+                                                1532,
+                                                736,
+                                                1569
+                                            ],
+                                            "page_number": 1
+                                        },
+                                        {
+                                            "name": "kwota_pomocy_euro_5",
+                                            "type": "text",
+                                            "coordinates": [
+                                                1190,
+                                                1532,
+                                                1532,
+                                                1569
+                                            ],
+                                            "page_number": 1
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "kwota_pomocy_pln_suma_2",
+                    "type": "text",
+                    "coordinates": [
+                        395,
+                        1600,
+                        735,
+                        1638
+                    ],
+                    "page_number": 1
+                },
+                {
+                    "name": "kwota_pomocy_euro_suma_2",
+                    "type": "text",
+                    "coordinates": [
+                        1138,
+                        1600,
+                        1430,
+                        1638
+                    ],
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "nazwisko_beneficjent",
+            "type": "text",
+            "coordinates": [
+                735,
+                1939,
+                1496,
+                1998
+            ],
+            "page_number": 1
+        },
+        {
+            "name": "data_podpisu",
+            "type": "complex",
+            "subfields": [
+                {
+                    "coordinates": [
+                        219,
+                        1961,
+                        313,
+                        2004
+                    ],
+                    "type": "rectangles",
+                    "n_rectangles": 2,
+                    "char_range": [
+                        8,
+                        10
+                    ],
+                    "page_number": 1
+                },
+                {
+                    "coordinates": [
+                        318,
+                        1961,
+                        413,
+                        2004
+                    ],
+                    "type": "rectangles",
+                    "n_rectangles": 2,
+                    "char_range": [
+                        5,
+                        6
+                    ],
+                    "page_number": 1
+                },
+                {
+                    "coordinates": [
+                        417,
+                        1961,
+                        613,
+                        2004
+                    ],
+                    "type": "rectangles",
+                    "n_rectangles": 4,
+                    "char_range": [
+                        0,
+                        3
+                    ],
+                    "page_number": 1
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+OŚWIADCZENIE O POMOCY DE MINIMIS INFORMACJA O UZYSKANEJ POMOCY DE MINIMIS Oświadczam, iż: (pełna nazwa) {imie_nazwisko_beneficjent} * w okresie w ciągu bieżącego roku podatkowego oraz dwóch poprzedzających go lat podatkowych nie uzyskał/a pomocy publicznej de minimis. * w ciągu bieżącego roku podatkowego oraz dwóch poprzedzających go lat budżetowych uzyskał/a pomoc publiczną de minimis w następującej wielkości (proszę wypełnić poniższą tabelę**):
+| Lp. | Podmiot udzielający pomocy | Podstawa prawna otrzymanej pomocy | Dzień udzielenia pomocy (dzień-miesiąc-rok) | Wartość pomocy brutto | Wartość pomocy brutto | 
+|:------|:-----------------------------|:----------------------------------------------|:----------------------------------------------|:------------------------|:------------------------| 
+| Lp. | Podmiot udzielający pomocy | Podstawa prawna otrzymanej pomocy | Dzień udzielenia pomocy (dzień-miesiąc-rok) | w PLN | w EUR | 
+| |{organ_pomagajacy} | {podstawa_prawna} | {data_pomocy} | {kwota_pomocy_pln} | {kwota_pomocy_euro} | 
+| |{organ_pomagajacy_2} | {podstawa_prawna_2} | {data_pomocy_2} | {kwota_pomocy_pln_2} | {kwota_pomocy_euro_2} | 
+| | | | | | | 
+| | | | | | | 
+Łączna wartość 
+de minimis {kwota_pomocy_pln_suma} {kwota_pomocy_euro_suma}
+Oświadczam, że dane zawarte w niniejszej informacji są zgodne ze stanem faktycznym. 
+(podpis ) {imie_nazwisko_beneficjent} * – należy zakreślić właściwą odpowiedź. ** – wszelkie informacje zawarte w tabeli powinny być zgodnie z Zaświadczeniami o udzielonej pomocy de minimis, jakie Beneficjent Ostateczny otrzymał od podmiotów udzielających mu pomocy de minimis w okresie bieżącego roku podatkowego oraz dwóch poprzedzających go lat podatkowych {tick_LEGACYFUNC}

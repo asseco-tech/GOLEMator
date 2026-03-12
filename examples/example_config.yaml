@@ -1,0 +1,15 @@
+path_to_templates: templates/image_based
+
+document_types:
+  - type: de_minimis
+    number_to_generate: 10
+
+use_templates:          
+  de_minimis:
+    - 'de_minimis_ZUS_RPD_1.txt'
+    - 'de_minimis_3.txt'
+    - 'de_minimis_4.txt'
+    - 'de_minimis_ZUS.txt'
+
+generation_settings:
+  probability_to_generate_OCR_Error_rows: 0.0  # per generated document, an additional OCR-corrupted copy is appended with this probability (0.0 = never, 1.0 = always → 2× rows)

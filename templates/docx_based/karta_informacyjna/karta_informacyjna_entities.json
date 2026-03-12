@@ -1,0 +1,33 @@
+{
+    "template_name": "karta_informacyjna",
+    "doc_type": "karta_informacyjna",
+    "entities": {
+        "nazwisko_imie_ubezpieczony": "nazwisko_imie_pacjenta",
+        "pesel_ubezpieczony": "pesel_pacjenta",
+        "data_ur_ubezpieczony": "data_urodzenia_pacjenta",
+        "data_wyk1od_ubezpieczony": "data_wykon_od_wyksztalcenie1",
+        "data_wyk1do_ubezpieczony": "data_wykon_do_wyksztalcenie1",
+        "data_wyk2od_ubezpieczony": "data_wykon_od_wyksztalcenie2",
+        "data_wyk2do_ubezpieczony": "data_wykon_do_wyksztalcenie2",
+        "nazwisko_ubezpieczony2": "nazwisko_pacjenta_powtorzone",
+        "liczba_wk1": "liczba_wyksztalcenie1",
+        "liczba_wk2": "liczba_wyksztalcenie2",
+        "adres_ulicy_ubezpieczony": "adres_ulicy_pacjenta",
+        "miejscowosc_ub11": "miejscowosc_pacjenta_1",
+        "miejscowosc_ub12": "miejscowosc_pacjenta_2",
+        "nazwisko_imie_zona": "nazwisko_imie_wspolmiezszkaniec",
+        "miejscowosc_ub21": "miejscowosc_wspolmiezszkaniec_1",
+        "miejscowosc_ub22": "miejscowosc_wspolmiezszkaniec_2",
+        "liczba_choroba": "liczba_chorob",
+        "kody_icd10_1": "kod_icd10_choroby",
+        "choroba_podstawowa_1": "nazwa_choroby",
+        "opis_choroby_1": "opis_choroby",
+        "wywiad_medyczny_1": "wywiad_medyczny",
+        "wykonane_badania_1": "wykonane_badania",
+        "badania_rtg_1": "wyniki_badania_rtg",
+        "zastosowane_leczenie_1": "zastosowane_leczenie",
+        "zalecenia_lekarskie_1": "zalecenia_lekarskie",
+        "nazwisko_imie_lek": "nazwisko_imie_lekarza"
+    },
+    "group_of_dependent_entities": {}
+}

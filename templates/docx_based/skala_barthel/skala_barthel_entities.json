@@ -1,0 +1,24 @@
+{
+    "template_name": "skala_barthel",
+    "doc_type": "skala_barthel",
+    "entities": {
+        "numer_zaswiadczenia": "numer_zaswiadczenia",
+        "imie_nazwisko_1": "imie_nazwisko_pacjenta",
+        "data_urodzenia_1": "data_urodzenia_pacjenta",
+        "zero_to_ten_1": "01_spozywanie_posilkow",
+        "zero_to_fifteen_1": "02_przemieszczanie_sie",
+        "zero_to_five_1": "03_utrzymanie_higieny",
+        "zero_to_ten_2": "04_korzystanie_z_toalety",
+        "zero_to_five_2": "05_mycie_i_kapiel",
+        "zero_to_fifteen_2": "06_poruszanie_po_plaskim",
+        "zero_to_ten_3": "07_wchodzenie_schodzenie_po_schodach",
+        "zero_to_ten_4": "08_ubieranie_sie",
+        "zero_to_ten_5": "09_kontrola_stolca",
+        "zero_to_ten_6": "10_kontrola_moczu",
+        "data_1": "data_lekarza",
+        "podpis_1": "podpis_lekarza",
+        "data_2": "data_pielegniarki",
+        "podpis_2": "podpis_pielegniarki"
+    },
+    "group_of_dependent_entities": {}
+}

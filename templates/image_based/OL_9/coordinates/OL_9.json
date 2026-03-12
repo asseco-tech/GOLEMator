@@ -1,0 +1,348 @@
+{
+    "number_of_pages": 2,
+    "page_path_folder": "../images/",
+    "page_path_list": [
+        "OL_9_1.png",
+        "OL_9_2.png"
+    ],
+    "entities_list": [
+        {
+            "name": "pesel_albo_seria_paszportu_i_data_urodzenia",
+            "type": "choice",
+            "options": [
+                {
+                    "option": "pesel",
+                    "coordinates": [
+                        662,
+                        894,
+                        1207,
+                        936
+                    ],
+                    "name": "pesel",
+                    "type": "rectangles",
+                    "n_rectangles": 11,
+                    "page_number": 0
+                },
+                {
+                    "option": "seria_nr_dowodu",
+                    "name": "seria_nr_dowodu",
+                    "type": "list",
+                    "subfields": [
+                        {
+                            "name": "seria_nr_dowodu",
+                            "type": "text",
+                            "coordinates": [
+                                662,
+                                969,
+                                1532,
+                                1011
+                            ],
+                            "page_number": 0
+                        },
+                        {
+                            "name": "data_urodzenia",
+                            "type": "complex",
+                            "subfields": [
+                                {
+                                    "coordinates": [
+                                        663,
+                                        1091,
+                                        764,
+                                        1132
+                                    ],
+                                    "type": "rectangles",
+                                    "n_rectangles": 2,
+                                    "char_range": [
+                                        8,
+                                        10
+                                    ],
+                                    "page_number": 0
+                                },
+                                {
+                                    "coordinates": [
+                                        764,
+                                        1091,
+                                        862,
+                                        1132
+                                    ],
+                                    "type": "rectangles",
+                                    "n_rectangles": 2,
+                                    "char_range": [
+                                        5,
+                                        6
+                                    ],
+                                    "page_number": 0
+                                },
+                                {
+                                    "coordinates": [
+                                        862,
+                                        1091,
+                                        1059,
+                                        1132
+                                    ],
+                                    "type": "rectangles",
+                                    "n_rectangles": 4,
+                                    "char_range": [
+                                        0,
+                                        3
+                                    ],
+                                    "page_number": 0
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "imie",
+            "type": "text",
+            "coordinates": [
+                663,
+                1192,
+                1532,
+                1233
+            ],
+            "page_number": 0
+        },
+        {
+            "name": "nazwisko",
+            "type": "text",
+            "coordinates": [
+                663,
+                1264,
+                1532,
+                1303
+            ],
+            "page_number": 0
+        },
+        {
+            "name": "ulica",
+            "type": "text",
+            "coordinates": [
+                663,
+                1338,
+                1205,
+                1379
+            ],
+            "page_number": 0
+        },
+        {
+            "name": "nr_ulicy",
+            "type": "text",
+            "coordinates": [
+                663,
+                1414,
+                860,
+                1454
+            ],
+            "page_number": 0
+        },
+        {
+            "name": "nr_lokalu",
+            "type": "text",
+            "coordinates": [
+                1111,
+                1413,
+                1307,
+                1454
+            ],
+            "page_number": 0
+        },
+        {
+            "name": "kod_pocztowy",
+            "type": "text",
+            "coordinates": [
+                1111,
+                1485,
+                858,
+                1454
+            ],
+            "page_number": 0
+        },
+        {
+            "name": "miejscowosc",
+            "type": "text",
+            "coordinates": [
+                1111,
+                1489,
+                1536,
+                1527
+            ],
+            "page_number": 0
+        },
+        {
+            "name": "podac_nr_tel",
+            "type": "choice",
+            "options": [
+                {
+                    "option": "nie",
+                    "name": "empty_field",
+                    "type": "empty",
+                    "page_number": 0
+                },
+                {
+                    "option": "tak",
+                    "name": "telefon",
+                    "type": "text",
+                    "coordinates": [
+                        663,
+                        1660,
+                        1532,
+                        1703
+                    ],
+                    "page_number": 0
+                }
+            ]
+        },
+        {
+            "name": "choroba_podstawowa",
+            "type": "text",
+            "coordinates": [
+                119,
+                1855,
+                1534,
+                1999
+            ],
+            "page_number": 0
+        },
+        {
+            "name": "choroba_podstawowa_2",
+            "type": "choice",
+            "options": [
+                {
+                    "option": "nie",
+                    "name": "empty_field",
+                    "type": "empty",
+                    "page_number": 0
+                },
+                {
+                    "option": "tak",
+                    "name": "choroba_podstawowa_2",
+                    "type": "text",
+                    "coordinates": [
+                        119,
+                        2056,
+                        1534,
+                        2156
+                    ],
+                    "page_number": 0
+                }
+            ]
+        },
+        {
+            "name": "opis_choroby",
+            "type": "text",
+            "coordinates": [
+                117,
+                318,
+                1532,
+                648
+            ],
+            "page_number": 1
+        },
+        {
+            "name": "rokowanie",
+            "type": "text",
+            "coordinates": [
+                117,
+                812,
+                1532,
+                1125
+            ],
+            "page_number": 1
+        },
+        {
+            "name": "osoba_ubezpieczona",
+            "type": "choice",
+            "options": [
+                {
+                    "option": "zdolna",
+                    "coordinates": [
+                        427,
+                        1267,
+                        474,
+                        1307
+                    ],
+                    "name": "tick_zdolny",
+                    "type": "text",
+                    "page_number": 1
+                },
+                {
+                    "option": "niezdolna",
+                    "coordinates": [
+                        427,
+                        1339,
+                        474,
+                        1380
+                    ],
+                    "name": "tick_niezdolny",
+                    "type": "text",
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "data_podpisu",
+            "type": "complex",
+            "subfields": [
+                {
+                    "coordinates": [
+                        213,
+                        1918,
+                        315,
+                        1962
+                    ],
+                    "type": "rectangles",
+                    "n_rectangles": 2,
+                    "char_range": [
+                        8,
+                        10
+                    ],
+                    "page_number": 1
+                },
+                {
+                    "coordinates": [
+                        315,
+                        1918,
+                        415,
+                        1962
+                    ],
+                    "type": "rectangles",
+                    "n_rectangles": 2,
+                    "char_range": [
+                        5,
+                        6
+                    ],
+                    "page_number": 1
+                },
+                {
+                    "coordinates": [
+                        415,
+                        1918,
+                        614,
+                        1962
+                    ],
+                    "type": "rectangles",
+                    "n_rectangles": 4,
+                    "char_range": [
+                        0,
+                        3
+                    ],
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "podpis_lekarza",
+            "type": "text",
+            "coordinates": [
+                711,
+                1915,
+                1532,
+                1966
+            ],
+            "page_number": 1
+        }
+    ]
+}
